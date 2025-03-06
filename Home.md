@@ -1,1 +1,1 @@
-Welcome to the treenetai wiki!
+Welcome to the TreeNetAI wiki!
